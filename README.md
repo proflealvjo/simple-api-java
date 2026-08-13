@@ -14,7 +14,7 @@ Aplicação API
 docker compose up --build
 ```
 
-## Testes unitários (validação)
+## Testes unitários
 
 ./mvnw test
 
@@ -24,4 +24,3 @@ docker compose up --build
 http://localhost:8080/swagger-ui/index.html
 
 ![](/assets/images/swagger.png)
-
